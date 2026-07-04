@@ -1,3 +1,4 @@
-flask
-tensorflow
-Pillow
+streamlit
+pandas
+scikit-learn
+joblib
